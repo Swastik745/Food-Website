@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover popular restaurants near you and order your favourites.">
+  <title>Crave — Discover Great Food Near You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="Crave home">
+        <span class="brand-mark">c</span>
+        <span>crave<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#restaurants">Restaurants</a>
+        <a href="#offers">Offers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="login-btn" href="#login">Log in <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> GOOD FOOD, GOOD MOOD</div>
+        <h1>Discover the Best Restaurants <span>Near You</span></h1>
+        <p>From comfort food to something extraordinary — find your next favourite meal, delivered fresh to your door.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#restaurants">Explore Restaurants <span aria-hidden="true">→</span></a>
+          <span class="delivery-note"><span class="delivery-icon">✦</span> Fresh picks, just for you</span>
+        </div>
+        <div class="hero-stats">
+          <div><strong>250+</strong><span>Restaurants</span></div>
+          <div><strong>30 min</strong><span>Average delivery</span></div>
+          <div><strong>4.8 <span class="tiny-star">★</span></strong><span>Customer rating</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="A delicious meal with fresh ingredients">
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85" alt="Fresh colourful food bowl">
+        </div>
+        <div class="floating-card floating-rating"><span class="rating-icon">★</span><span><strong>4.9/5</strong><small>Loved by foodies</small></span></div>
+        <div class="floating-card floating-delivery"><span class="delivery-emoji">🛵</span><span><strong>Fast delivery</strong><small>At your doorstep</small></span></div>
+        <span class="hero-spark spark-one">✳</span>
+        <span class="hero-spark spark-two">✦</span>
+      </div>
+    </section>
+
+    <section class="listing-section" id="restaurants">
+      <div class="section-topline">
+        <div>
+          <span class="section-kicker">THE LOCAL FAVOURITES</span>
+          <h2>Popular Restaurants Near You</h2>
+          <p class="section-description">Handpicked places serving up something delicious.</p>
+        </div>
+        <a class="view-all" href="#restaurants">View all restaurants <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="filter-row" aria-label="Restaurant categories">
+        <span class="filter-label">Explore by taste</span>
+        <a class="filter-chip selected" href="#restaurants">All restaurants</a>
+        <a class="filter-chip" href="#restaurants">Indian</a>
+        <a class="filter-chip" href="#restaurants">Italian</a>
+        <a class="filter-chip" href="#restaurants">Asian</a>
+        <a class="filter-chip" href="#restaurants">Fast food</a>
+      </div>
+
+      <div class="restaurant-grid">
+        <article class="restaurant-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=900&q=85" alt="Indian curry served with rice and bread">
+            <span class="offer-badge">20% OFF</span>
+            <span class="featured-label">★ Featured</span>
+            <button class="save-btn" aria-label="Save Spice Route">♡</button>
+          </div>
+          <div class="card-content">
+            <div class="card-title-row"><h3>Spice Route</h3><span class="rating">★ 4.8</span></div>
+            <p class="food-type">North Indian · Mughlai</p>
+            <div class="card-meta"><span>◷ 25–30 min</span><span>Min. ₹149</span></div>
+            <div class="card-bottom"><span class="delivery-tag">Free delivery</span><span class="distance">1.2 km away</span></div>
+          </div>
+        </article>
+
+        <article class="restaurant-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85" alt="Freshly baked pizza with toppings">
+            <span class="offer-badge">15% OFF</span>
+            <button class="save-btn" aria-label="Save Napoli House">♡</button>
+          </div>
+          <div class="card-content">
+            <div class="card-title-row"><h3>Napoli House</h3><span class="rating">★ 4.7</span></div>
+            <p class="food-type">Italian · Wood-fired Pizza</p>
+            <div class="card-meta"><span>◷ 30–35 min</span><span>Min. ₹199</span></div>
+            <div class="card-bottom"><span class="delivery-tag">Free delivery</span><span class="distance">2.0 km away</span></div>
+          </div>
+        </article>
+
+        <article class="restaurant-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=85" alt="Asian noodles in a bowl">
+            <span class="offer-badge">FREE DELIVERY</span>
+            <button class="save-btn" aria-label="Save Wok This Way">♡</button>
+          </div>
+          <div class="card-content">
+            <div class="card-title-row"><h3>Wok This Way</h3><span class="rating">★ 4.6</span></div>
+            <p class="food-type">Chinese · Pan-Asian</p>
+            <div class="card-meta"><span>◷ 20–25 min</span><span>Min. ₹129</span></div>
+            <div class="card-bottom"><span class="delivery-tag">Free delivery</span><span class="distance">0.8 km away</span></div>
+          </div>
+        </article>
+
+        <article class="restaurant-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85" alt="Juicy cheeseburger with fresh lettuce">
+            <span class="offer-badge">BUY 1 GET 1</span>
+            <button class="save-btn" aria-label="Save Burger Barn">♡</button>
+          </div>
+          <div class="card-content">
+            <div class="card-title-row"><h3>Burger Barn</h3><span class="rating">★ 4.5</span></div>
+            <p class="food-type">American · Fast Food</p>
+            <div class="card-meta"><span>◷ 20–30 min</span><span>Min. ₹99</span></div>
+            <div class="card-bottom"><span class="delivery-tag">Free delivery</span><span class="distance">1.5 km away</span></div>
+          </div>
+        </article>
+
+        <article class="restaurant-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85" alt="Fresh salad with vegetables">
+            <span class="offer-badge">10% OFF</span>
+            <button class="save-btn" aria-label="Save Green Bowl">♡</button>
+          </div>
+          <div class="card-content">
+            <div class="card-title-row"><h3>Green Bowl</h3><span class="rating">★ 4.9</span></div>
+            <p class="food-type">Healthy · Salads</p>
+            <div class="card-meta"><span>◷ 15–25 min</span><span>Min. ₹179</span></div>
+            <div class="card-bottom"><span class="delivery-tag">Free delivery</span><span class="distance">1.1 km away</span></div>
+          </div>
+        </article>
+
+        <article class="restaurant-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=85" alt="Sweet dessert topped with cream">
+            <span class="offer-badge">FLAT ₹50 OFF</span>
+            <button class="save-btn" aria-label="Save Sugar Rush">♡</button>
+          </div>
+          <div class="card-content">
+            <div class="card-title-row"><h3>Sugar Rush</h3><span class="rating">★ 4.7</span></div>
+            <p class="food-type">Desserts · Bakery</p>
+            <div class="card-meta"><span>◷ 25–35 min</span><span>Min. ₹149</span></div>
+            <div class="card-bottom"><span class="delivery-tag">Free delivery</span><span class="distance">2.3 km away</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="bottom-note"><span>✦</span> A little something delicious is always around the corner.</div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="#"><span class="brand-mark">c</span><span>crave<span class="brand-dot">.</span></span></a>
+      <p>Good food. Great moments. Delivered with love.</p>
+      <span class="copyright">© 2026 Crave. Made for food lovers.</span>
+    </div>
+  </footer>
+</body>
+</html>
